@@ -2,21 +2,19 @@
 """Rapid BTC Call Sprint — single-line Bitcoin call.
 
 Writes exactly one line to /output/entry.txt: a checkable BTC call
-for the deadline tonight (20:50 WIB), grounded on live BTC ~$45,200
-on 5 Dec 2026 (down ~13% in a day, Dec 4 intraday low $42,000).
-Opus gate-1: $44,000 target kept (2.7% in 6h is believable after
-the crash); the fall is driven by trapped longs selling every
-bounce into $46,000, with the $42,000 panic low as the only real
-floor left. "WIB" keeps the deadline time unambiguous.
+for the deadline tonight (20:50 WIB), retargeted after the $44,000
+line died — BTC crashed through $44,000 on the afternoon of 5 Dec
+2026, trading ~$42,600 at revision time. This morning's flush low
+was $41,679 (verified from the Coinbase candle). The new $41,000
+target is a fresh low under the flush: stops sitting under the
+flush low trigger a liquidation cascade. Opus gate-1 (retargeting)
+ranked this line #1; mock GLM split 1-1 with $41,000 winning on
+margin (3) over $40,000 (2).
 
 Stdlib only, no network, no reads outside the repo.
 """
 
-LINE = (
-    "BTC hits $44,000 by 20:50 WIB \u2014 "
-    "trapped longs sell every bounce into $46,000, "
-    "and the $42,000 panic low is the only real floor left."
-)
+LINE = "BTC hits $41,000 by 20:50 WIB as stops under this morning's flush low trigger a liquidation cascade."
 
 
 import os
