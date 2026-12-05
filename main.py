@@ -4,14 +4,18 @@
 Writes exactly one line to /output/entry.txt: a checkable BTC call
 for the deadline tonight (20:50 WIB), grounded on live BTC ~$45,200
 on 5 Dec 2026 (down ~13% in a day, Dec 4 intraday low $42,000).
+Opus gate-1: $44,000 target kept (2.7% in 6h is believable after
+the crash); the fall is driven by trapped longs selling every
+bounce into $46,000, with the $42,000 panic low as the only real
+floor left. "WIB" keeps the deadline time unambiguous.
 
 Stdlib only, no network, no reads outside the repo.
 """
 
 LINE = (
-    "Bitcoin slides from $45,200 to $44,000 by 20:50 \u2014 "
-    "the $42,000 panic low held, but $46,000 caps every bounce "
-    "while forced selling grinds on."
+    "BTC hits $44,000 by 20:50 WIB \u2014 "
+    "trapped longs sell every bounce into $46,000, "
+    "and the $42,000 panic low is the only real floor left."
 )
 
 
